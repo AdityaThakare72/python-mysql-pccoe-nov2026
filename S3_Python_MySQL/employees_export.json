@@ -1,0 +1,27 @@
+[
+  {
+    "name":"Amit Kale",
+    "department":"IT",
+    "net_salary":45000.0
+  },
+  {
+    "name":"Riya Sawant",
+    "department":"HR",
+    "net_salary":38500.0
+  },
+  {
+    "name":"Vikram Rane",
+    "department":"Finance",
+    "net_salary":55000.0
+  },
+  {
+    "name":"Sakshi Mane",
+    "department":"IT",
+    "net_salary":50000.0
+  },
+  {
+    "name":"Nikhil Gaikwad",
+    "department":"Sales",
+    "net_salary":35000.0
+  }
+]

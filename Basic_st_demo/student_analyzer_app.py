@@ -55,6 +55,7 @@ col1, col2 = st.columns(2)
 col1.metric("Class average", f"{class_avg:.2f}")
 col2.metric("Topper", topper["name"], f"{topper['total']} marks")
 
+
 st.subheader("All students")
 st.table([
     {"Name": s["name"], "Total": s["total"], "Average": f"{s['average']:.2f}", "Grade": s["grade"]}

@@ -1,0 +1,7 @@
+[
+  {"book_id": "B001", "title": "Python Crash Course", "author": "Eric Matthes", "available": true, "issued_to": null},
+  {"book_id": "B002", "title": "Automate the Boring Stuff with Python", "author": "Al Sweigart", "available": false, "issued_to": "U102"},
+  {"book_id": "B003", "title": "Learning SQL", "author": "Alan Beaulieu", "available": true, "issued_to": null},
+  {"book_id": "B004", "title": "Fluent Python", "author": "Luciano Ramalho", "available": true, "issued_to": null},
+  {"book_id": "B005", "title": "Head First Python", "author": "Paul Barry", "available": true, "issued_to": null}
+]

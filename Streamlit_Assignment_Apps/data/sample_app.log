@@ -1,0 +1,30 @@
+2026-11-20 09:00:01 INFO [Server] Application started on port 8000
+2026-11-20 09:00:05 INFO [Database] Connected to database
+2026-11-20 09:02:11 WARNING [Memory] Memory usage at 75%
+2026-11-20 09:05:42 ERROR [Database] Connection timeout after 30s
+2026-11-20 09:06:10 INFO [Database] Reconnected to database
+2026-11-20 09:10:23 ERROR [Auth] Invalid password for user 'rahul'
+2026-11-20 09:11:02 ERROR [Auth] Invalid password for user 'rahul'
+2026-11-20 09:15:37 INFO [API] GET /students 200
+2026-11-20 09:16:48 ERROR [API] GET /students/999 404 Not Found
+2026-11-20 09:20:00 WARNING [Disk] Disk usage at 82%
+2026-11-20 09:22:14 ERROR [Database] Connection timeout after 30s
+2026-11-20 09:25:31 ERROR [FileIO] File not found: reports/nov.csv
+2026-11-20 09:30:45 INFO [API] POST /students 201
+2026-11-20 09:31:09 ERROR [API] POST /marks 500 Internal Server Error
+2026-11-20 09:35:52 ERROR [Auth] Token expired for user 'sneha'
+2026-11-20 09:40:18 ERROR [Database] Deadlock detected on table 'accounts'
+2026-11-20 09:42:33 WARNING [Memory] Memory usage at 88%
+2026-11-20 09:45:00 ERROR [Memory] Out of memory while loading report
+2026-11-20 09:47:26 INFO [Server] Worker restarted
+2026-11-20 09:50:12 ERROR [Database] Connection timeout after 30s
+2026-11-20 09:52:40 ERROR [API] GET /courses/12 404 Not Found
+2026-11-20 09:55:03 ERROR [Auth] Invalid password for user 'omkar'
+2026-11-20 10:00:00 INFO [Scheduler] Daily backup started
+2026-11-20 10:04:17 ERROR [FileIO] Permission denied: /backup/db.sql
+2026-11-20 10:05:00 ERROR [Scheduler] Daily backup failed
+2026-11-20 10:10:29 ERROR [API] POST /marks 500 Internal Server Error
+2026-11-20 10:12:44 ERROR [Database] Connection timeout after 30s
+2026-11-20 10:15:51 WARNING [Disk] Disk usage at 91%
+2026-11-20 10:20:08 ERROR [FileIO] File not found: reports/dec.csv
+2026-11-20 10:25:36 INFO [Server] Health check OK
