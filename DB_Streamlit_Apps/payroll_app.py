@@ -9,8 +9,8 @@ import streamlit as st
 # Same MySQL login as the MySQL session
 DB_CONFIG = {
     "host": "localhost",
-    "user": "student",
-    "password": "student123",
+    "user": "adi",
+    "password": "pass123",
     "database": "python_demo",
 }
 
