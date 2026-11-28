@@ -23,12 +23,19 @@ The repository also includes setup PDFs for MySQL, Python, and Streamlit on Wind
 - MySQL 8 or MariaDB
 - Python packages:
   - `mysql-connector-python`
+  - `pandas`
   - `streamlit`
 
-Install the Python packages with:
+Install the Python packages on Windows with:
+
+```cmd
+py -m pip install mysql-connector-python pandas streamlit jupyter
+```
+
+Or, for Anaconda or an existing Python environment:
 
 ```bash
-python -m pip install mysql-connector-python streamlit jupyter
+python -m pip install mysql-connector-python pandas streamlit jupyter
 ```
 
 ## Getting started
@@ -43,16 +50,35 @@ Then open the notebooks in `S1_Python_File_Handling`, `S2_Python_Exception_Handl
 
 ## MySQL setup
 
-Make sure the MySQL or MariaDB server is running. From the repository root, initialize the shared database using one of the setup scripts:
+Make sure the MySQL or MariaDB server is running.
+
+The Windows setup PDF uses:
+
+```text
+Host: localhost
+User: student
+Password: student123
+Database: python_demo
+```
+
+Create the practice user from the MySQL root prompt:
+
+```sql
+CREATE DATABASE IF NOT EXISTS python_demo;
+CREATE USER 'student'@'localhost' IDENTIFIED BY 'student123';
+GRANT ALL PRIVILEGES ON python_demo.* TO 'student'@'localhost';
+```
+
+If `mysql` is on `PATH`, initialize the shared database from the repository root:
 
 ```bash
-mysql -u adi -p < DB_Streamlit_Apps/python_mysql_setup.sql
+mysql -u student -p < DB_Streamlit_Apps/python_mysql_setup.sql
 ```
 
 You can use the setup script from another session folder with the same database name:
 
 ```bash
-mysql -u adi -p < S3_Python_MySQL/python_mysql_setup.sql
+mysql -u student -p < S3_Python_MySQL/python_mysql_setup.sql
 ```
 
 The script creates the `python_demo` database and the following tables:
@@ -63,7 +89,13 @@ The script creates the `python_demo` database and the following tables:
 - `courses`
 - `enrollments`
 
-It also inserts sample records. If `adi` is not an existing MySQL user, replace it with your own MySQL username.
+It also inserts sample records.
+
+On Windows, if `mysql` is not recognized, use the full executable path:
+
+```cmd
+"C:\Program Files\MySQL\MySQL Server 8.4\bin\mysql.exe" -u student -p
+```
 
 ## Running the Streamlit applications
 
@@ -75,14 +107,22 @@ streamlit run DB_Streamlit_Apps/payroll_app.py
 streamlit run DB_Streamlit_Apps/banking_app.py
 ```
 
-Streamlit opens the app in your default browser.
+Streamlit opens the app in your default browser at `http://localhost:8501`.
+
+If `streamlit` is not on `PATH`, use:
+
+```cmd
+python -m streamlit run Basic_st_demo/student_analyzer_app.py
+python -m streamlit run DB_Streamlit_Apps/payroll_app.py
+python -m streamlit run DB_Streamlit_Apps/banking_app.py
+```
 
 ### Database login configuration
 
 The database settings are defined directly in the app source:
 
 - Banking app: `student` / `student123`
-- Payroll app: `adi` / `pass123`
+- Payroll app: `student` / `student123`
 
 For your local environment, create suitable MySQL users or update the `DB_CONFIG` dictionary in the relevant app. Do not commit real production credentials.
 
